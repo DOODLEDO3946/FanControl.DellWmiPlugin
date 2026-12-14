@@ -16,7 +16,7 @@ namespace FanControl.DellWmiPlugin
         private const int MaxTemps = 10;
         private const int FanMaxState = 3;          // off / low / high (state 3 == 2 on the 5540)
         private const int FailsafeCpuTemp = 95;     // °C: force high regardless of the curve
-        private const int ReassertAfterUpdates = 20; // ~20 s of persistent mismatch
+        private const int ReassertAfterUpdates = 120; // ~20 s of persistent mismatch
 
         private static readonly string[] TempLabels = { "CPU", "GPU", "SODIMM", "Other", "Ambient", "Other" };
 
